@@ -1,0 +1,386 @@
+/* ============================================
+   VARIABLES — GitHub dark theme palette
+   ============================================ */
+:root{
+  --bg: #0d1117;
+  --card: #161b22;
+  --line: #30363d;
+  --accent: #58a6ff;
+  --text: #e6edf3;
+  --muted: #8b949e;
+  --ghost: rgba(255,255,255,0.09); /* color of the big background section labels */
+}
+
+/* ============================================
+   RESET & BASE
+   ============================================ */
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  background:var(--bg);
+  /* faint grid pattern across the whole page */
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size:42px 42px;
+  color:var(--text);
+  font-family:'Inter', sans-serif;
+  overflow-x:hidden;
+}
+
+/* Each <section> is one block of the page. Padding controls the rhythm between
+   sections; height is left to content so short sections (Contact, Education)
+   don't end up with huge empty gaps the way a forced 100vh would cause. */
+section{
+  position:relative;
+  padding:7rem 6vw;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  overflow:hidden; /* clips the oversized ghost text so it can't cause horizontal scroll */
+}
+
+/* Hero is the only section that takes the full screen, for a landing-page feel */
+#hero{
+  min-height:100vh;
+}
+
+/* Big outlined section name in the background (PROJECTS / SKILLS / EDUCATION / CONTACT) */
+.ghost{
+  position:absolute;
+  top:2rem; left:0; right:0;
+  text-align:center;
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  font-size:clamp(5rem, 16vw, 13.5rem);
+  color:transparent;
+  -webkit-text-stroke:1.5px var(--ghost);
+  letter-spacing:0.03em;
+  white-space:nowrap;
+  pointer-events:none;
+  user-select:none;
+  line-height:1;
+  overflow:hidden;
+}
+
+/* ============================================
+   HEADER / NAV
+   ============================================ */
+header{
+  position:fixed;
+  top:1.5rem; left:50%; transform:translateX(-50%);
+  z-index:30;
+}
+header nav{
+  display:flex;
+  gap:2.2rem;
+  padding:0.85rem 2rem;
+  border:1px solid var(--line);
+  border-radius:2.5rem;
+  background:rgba(13,17,23,0.7);
+  backdrop-filter:blur(14px);
+  -webkit-backdrop-filter:blur(14px);
+  box-shadow:0 8px 30px rgba(0,0,0,0.35);
+}
+header nav a{
+  color:var(--text);
+  text-decoration:none;
+  font-size:0.9rem;
+  font-weight:500;
+  letter-spacing:0.02em;
+  opacity:0.75;
+  transition:opacity .2s, color .2s;
+}
+header nav a:hover{opacity:1; color:var(--accent);}
+
+/* ============================================
+   HERO SECTION
+   ============================================ */
+#hero{
+  align-items:center;
+  text-align:center;
+  gap:1rem;
+}
+.eyebrow{
+  color:var(--muted);
+  letter-spacing:0.35em;
+  font-size:0.8rem;
+  font-weight:700;
+  text-transform:uppercase;
+  z-index:1;
+}
+h1.hero-title{
+  font-family:'Space Grotesk', sans-serif;
+  font-size:clamp(2.4rem, 6vw, 4rem);
+  color:var(--text);
+  font-weight:700;
+  letter-spacing:-0.01em;
+  line-height:1.15;
+  margin:0.5rem 0;
+  z-index:1;
+}
+h1.hero-title span{color:var(--accent);} /* highlighted phrase inside the heading */
+.hero-sub{
+  color:var(--muted);
+  font-size:1.05rem;
+  max-width:46ch;
+  line-height:1.5;
+  margin-bottom:1rem;
+  z-index:1;
+}
+
+/* Row of GitHub / LinkedIn / Email / Resume icons under the hero title */
+.icon-row{
+  display:flex;
+  gap:1.1rem;
+  justify-content:center;
+  z-index:1;
+  margin-top:0.5rem;
+}
+.icon-row a{
+  width:3.6rem; height:3.6rem;
+  border-radius:0.85rem;
+  display:flex; align-items:center; justify-content:center;
+  background:var(--card);
+  border:1px solid var(--line);
+  transition:transform .2s, border-color .2s;
+}
+.icon-row a:hover{transform:translateY(-3px); border-color:var(--accent);}
+.icon-row svg{width:1.7rem; height:1.7rem;}
+.icon-row a.i-linkedin svg{color:#4a9fd8;}
+.icon-row a.i-github svg{color:#e6e6e6;}
+.icon-row a.i-mail svg{color:#e0955a;}
+.icon-row a.i-resume svg{color:#b48ee0;}
+
+/* Bouncing down-arrow at the bottom of the hero */
+.scroll-hint{
+  position:absolute;
+  bottom:2.5rem; left:50%; transform:translateX(-50%);
+  color:var(--muted);
+  font-size:1.4rem;
+  animation:bob 1.8s infinite ease-in-out;
+}
+@keyframes bob{0%,100%{transform:translate(-50%,0);}50%{transform:translate(-50%,8px);}}
+
+/* ============================================
+   SHARED SECTION HEADINGS
+   (small accent label + optional larger title, used by Projects/Skills/Education)
+   ============================================ */
+.section-label{
+  font-family:'Space Grotesk', sans-serif;
+  font-size:0.9rem;
+  letter-spacing:0.3em;
+  text-transform:uppercase;
+  color:var(--accent);
+  margin-bottom:2.5rem;
+  z-index:1;
+}
+
+/* ============================================
+   PROJECTS
+   ============================================ */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+  gap:1.5rem;
+  z-index:1;
+}
+.card{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:0.75rem;
+  overflow:hidden;
+  display:flex;
+  flex-direction:column;
+  transition:transform .25s, border-color .25s;
+}
+.card:hover{transform:translateY(-6px); border-color:var(--accent);}
+.card-media{
+  height:170px;
+  background:linear-gradient(135deg, #1f2733, #161b22);
+  display:flex;align-items:center;justify-content:center;
+  font-family:'Space Grotesk', sans-serif;
+  font-size:2.2rem;
+  font-weight:700;
+  color:var(--accent);
+  letter-spacing:0.05em;
+}
+.card-body{padding:1.4rem;display:flex;flex-direction:column;flex:1;}
+.card-body h3{
+  font-family:'Space Grotesk', sans-serif;
+  font-size:1.15rem;
+  margin-bottom:0.6rem;
+  padding-bottom:0.6rem;
+  border-bottom:1px solid var(--line);
+}
+.card-body p{
+  color:var(--muted);
+  font-size:0.9rem;
+  line-height:1.5;
+  margin-bottom:1rem;
+  flex:1;
+}
+.stack{
+  color:var(--accent);
+  font-size:0.82rem;
+  margin-bottom:1rem;
+}
+.card-links{display:flex; gap:0.6rem;}
+.pill{
+  font-size:0.72rem;
+  font-weight:600;
+  letter-spacing:0.08em;
+  padding:0.45rem 0.9rem;
+  border-radius:0.4rem;
+  text-decoration:none;
+  text-transform:uppercase;
+}
+.pill.live{background:#b93b3b; color:#fff;}
+.pill.code{background:#2f333a; color:#e6e6e6;}
+
+/* ============================================
+   SKILLS
+   ============================================ */
+.skills-grid{
+  display:grid;
+  grid-template-columns:repeat(4, 1fr);
+  gap:1rem;
+  z-index:1;
+}
+.skill{
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:0.6rem;
+  padding:1rem;
+  display:flex;
+  align-items:center;
+  gap:0.9rem;
+  transition:transform .2s, border-color .2s;
+}
+.skill:hover{transform:translateY(-3px); border-color:var(--accent);}
+/* colored square behind each tech logo — background color is set inline per-skill in the HTML */
+.skill-icon{
+  width:2.6rem; height:2.6rem;
+  flex-shrink:0;
+  border-radius:0.5rem;
+  display:flex; align-items:center; justify-content:center;
+}
+.skill-icon img{width:1.4rem; height:1.4rem;}
+.skill-text h4{font-size:0.95rem; font-weight:600; color:var(--text);}
+.skill-text p{font-size:0.78rem; color:var(--muted); margin-top:0.1rem;}
+@media (max-width:900px){.skills-grid{grid-template-columns:repeat(2, 1fr);}}
+@media (max-width:480px){.skills-grid{grid-template-columns:1fr;}}
+
+/* ============================================
+   EDUCATION (timeline)
+   ============================================ */
+.timeline{
+  position:relative;
+  z-index:1;
+  max-width:900px;
+  width:100%;
+  margin:0 auto;
+  margin-top:6rem; /* extra clearance below the big "EDUCATION" ghost text, since this section is short */
+}
+.tl-item{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:1.5rem;
+  padding:1.6rem 0;
+  border-top:1px solid var(--line);
+}
+.tl-item:last-child{border-bottom:1px solid var(--line);}
+.tl-left{display:flex; gap:1rem; align-items:center;}
+.tl-icon{
+  width:2.6rem; height:2.6rem;
+  border-radius:0.5rem;
+  background:var(--card);
+  display:flex; align-items:center; justify-content:center;
+  font-family:'Space Grotesk', sans-serif;
+  font-weight:700;
+  color:var(--accent);
+  flex-shrink:0;
+}
+.tl-name{font-weight:700; font-size:1rem; letter-spacing:0.02em;}
+.tl-role{color:var(--muted); font-size:0.85rem; margin-top:0.2rem;}
+.tl-year{color:var(--accent); font-family:'Space Grotesk', sans-serif; font-weight:600;}
+
+/* ============================================
+   CONTACT
+   ============================================ */
+#contact{align-items:center; text-align:center;}
+.contact-box{
+  z-index:1;
+  background:var(--card);
+  border:1px solid var(--line);
+  border-radius:1rem;
+  padding:4rem 6rem;
+  min-width:min(560px, 80vw);
+  display:flex;
+  flex-direction:column;
+  gap:1.3rem;
+  align-items:center;
+}
+.contact-box a{
+  color:var(--accent);
+  text-decoration:none;
+  font-size:1.4rem;
+  font-weight:600;
+  display:flex; align-items:center; gap:0.7rem;
+}
+.contact-box .loc{color:var(--text); font-size:1.05rem; display:flex; align-items:center; gap:0.5rem;}
+footer{
+  z-index:1;
+  text-align:center;
+  color:var(--muted);
+  font-size:0.8rem;
+  margin-top:2.5rem;
+}
+
+/* ============================================
+   RESPONSIVE
+   ============================================ */
+
+/* Tablets and small laptops */
+@media (max-width:900px){
+  .contact-box{padding:3rem 3.5rem;}
+}
+
+/* Phones */
+@media (max-width:640px){
+  section{padding:5rem 5vw 4rem;}
+
+  /* ghost text: desktop keeps a large minimum size, but that minimum is
+     too wide for narrow screens and clips long words like "EDUCATION" —
+     scale it down here so it always fits within the viewport */
+  .ghost{font-size:clamp(2.2rem, 13vw, 6rem);}
+
+  /* nav: tighter pill so it fits narrow screens */
+  header{top:1rem;}
+  header nav{gap:1.1rem; padding:0.7rem 1.2rem;}
+  header nav a{font-size:0.8rem;}
+
+  /* hero icon row: slightly smaller buttons */
+  .icon-row a{width:3.1rem; height:3.1rem;}
+  .icon-row svg{width:1.4rem; height:1.4rem;}
+
+  /* timeline: stack the year under the entry instead of side-by-side */
+  .timeline{margin-top:3rem;} /* smaller ghost text on mobile needs less clearance */
+  .tl-item{flex-direction:column; justify-content:flex-start; align-items:flex-start; gap:0.5rem;}
+  .tl-year{font-size:0.9rem;}
+
+  /* contact box: fit the screen instead of a large fixed padding */
+  .contact-box{padding:2.5rem 1.8rem; min-width:auto; width:100%;}
+  .contact-box a{font-size:1.15rem;}
+}
+
+/* Small phones */
+@media (max-width:400px){
+  .ghost{font-size:clamp(1.9rem, 13vw, 5rem);}
+  header nav{gap:0.7rem; padding:0.6rem 0.9rem;}
+  header nav a{font-size:0.72rem;}
+  .icon-row{gap:0.7rem;}
+  .icon-row a{width:2.7rem; height:2.7rem;}
+  .icon-row svg{width:1.25rem; height:1.25rem;}
+}
