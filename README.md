@@ -2,7 +2,7 @@
 
 Personal portfolio site — built to showcase projects, skills, and education.
 
-🔗 **Live site:** https://YOUR_USERNAME.github.io/my-portfolio/
+🔗 **Live site:** (https://k-khant.github.io/my-portfolio/)
 
 ## Tech stack
 
