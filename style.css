@@ -830,3 +830,19 @@ html{scroll-padding-top:0!important}
 .language-switch a{text-decoration:none;color:#aab6ca!important;opacity:.75}
 .language-switch a:hover,.language-switch a.language-active{color:var(--blue)!important;opacity:1}
 @media(max-width:680px){.language-switch{gap:6px;margin-left:1px;font-size:.62rem}}
+
+/* Keep the language selector beside the contact action, at the far right. */
+.site-header .header-actions{
+  justify-self:end;
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+.site-header .language-switch{margin:0;flex:none}
+@media(max-width:680px){
+  .site-header .header-actions{gap:10px}
+}
+@media(max-width:460px){
+  .site-header .header-actions{grid-column:2;grid-row:1}
+  .site-header .header-cta{grid-column:auto;grid-row:auto}
+}
