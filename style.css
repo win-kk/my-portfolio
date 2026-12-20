@@ -494,3 +494,10 @@ footer .wordmark{color:#f3f6fc}
   .timeline-content h4{font-size:1.2rem}
   .timeline-tags span{font-size:.68rem}
 }
+
+
+/* Hero balance: lift the focus panel and bring the portfolio index into view sooner. */
+@media(min-width:681px){
+  .hero{padding-bottom:60px}
+  .hero-note{transform:translateY(3px)}
+}
