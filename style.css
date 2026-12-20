@@ -181,3 +181,65 @@ footer>a:last-child{text-decoration:none}
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
 }
+
+
+/* Dark theme and readability refinements */
+:root{
+  color-scheme:dark;
+  --paper:#0b1020;
+  --white:#121a2b;
+  --ink:#f3f6fc;
+  --muted:#b4bfd1;
+  --line:#29344a;
+  --blue:#83a5ff;
+  --blue-soft:#1a2a4b;
+}
+body{background:var(--paper);color:var(--ink)}
+::selection{background:#304b83;color:#fff}
+.site-header{background:rgba(11,16,32,.9);border-bottom-color:var(--line)}
+.site-header nav a{color:#c0cadb}
+.site-header nav a:hover,.header-cta:hover{color:var(--blue)}
+.header-cta{border-color:#46536b;color:#f3f6fc}
+.header-cta span,.text-link span,.project-link span{color:var(--blue)}
+.kicker{color:#b4bfd1}
+.hero-intro,.about-copy p,.section-aside,.project-info>p{color:#bdc7d7}
+.hero-note,.project-card{background:#121a2b;border-color:#2b3850;box-shadow:0 18px 55px rgba(0,0,0,.18)}
+.note-top,.note-label,.project-meta,.skills-group>p,.hero-index{color:#aab6ca}
+.note-title{color:#f4f6fb}
+.note-rule{background:#2d3a51}
+.focus-tags span,.skill-chips span{color:#e0e8f6;border-color:#3b4962;background:#18243a;font-size:.82rem;padding:10px 13px}
+.note-foot,.social-links a{color:#aab6ca}
+.hero-index{color:#8492a9}
+.work-section,.about-section{border-color:var(--line)}
+.eyebrow{color:#91adff}
+.section-heading h2,.contact-section h2{color:#f3f6fc}
+.project-card{border-color:#2b3850}
+.project-visual{border-right:1px solid #2b3850}
+.visual-clipflow{background:#17243a}
+.visual-nexfolio{background:#202342}
+.visual-kstudio{background:#292b31}
+.visual-caption{color:#aebbd0}
+.project-info h3{color:#f3f6fc}
+.project-meta{font-size:.68rem}
+.project-status{color:#70d6a6}
+.status-planned{color:#f1c875}
+.status-complete{color:#a9b9d4}
+.tech-list{margin-top:23px;gap:9px}
+.tech-list::before{content:"TECH STACK";flex-basis:100%;font:500 .66rem var(--mono);letter-spacing:.1em;color:#aab6ca;margin-bottom:2px}
+.tech-list span{font:500 .76rem var(--mono);color:#e3ebfa;background:#1b2941;border:1px solid #3a4a67;padding:9px 11px;border-radius:4px}
+.project-link{color:#f3f6fc;border-color:#52617a;font-size:.82rem}
+.text-link{border-color:#596780;color:#f3f6fc}
+.button-dark{background:#315fd6;color:#fff}
+.button-dark:hover{background:#4777f2}
+.about-copy p{font-size:1rem}
+.skills-panel{border-color:var(--line)}
+.skills-group{border-color:var(--line)}
+.education-strip{border-color:var(--line)}
+.education-strip strong{color:#f3f6fc}
+.education-strip>div span,.education-location{color:#b4bfd1}
+.contact-button{background:#315fd6;color:#fff}
+.contact-button:hover{background:#4777f2}
+footer{border-color:var(--line);color:#aab6ca}
+footer .wordmark{color:#f3f6fc}
+:focus-visible{outline-color:#91adff}
+@media(max-width:680px){.project-visual{border-right:0;border-bottom:1px solid #2b3850}}
