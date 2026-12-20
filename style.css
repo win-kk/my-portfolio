@@ -26,12 +26,12 @@ a{color:inherit}
 .site-header nav a:hover,.header-cta:hover{color:var(--blue)}
 .header-cta{border:1px solid #cbd1dc;border-radius:999px;padding:10px 16px}
 .header-cta span{color:var(--blue);margin-left:8px}
-.hero{min-height:650px;padding-top:105px;padding-bottom:90px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(280px,.65fr);align-items:center;gap:7vw;position:relative}
+.hero{min-height:650px;padding-top:105px;padding-bottom:90px;display:grid;grid-template-columns:minmax(0,1.55fr) minmax(280px,.7fr);align-items:center;gap:clamp(36px,5vw,68px);position:relative}
 .hero-copy{max-width:700px}
 .kicker,.eyebrow,.note-top,.note-label,.hero-index,.project-meta,.visual-caption,.skills-group>p,.folio-top,.folio-bottom,.architecture-art>span{font-family:var(--mono);font-size:.65rem;letter-spacing:.08em}
 .kicker{color:#647083;display:flex;align-items:center;gap:10px;margin-bottom:30px;flex-wrap:wrap}
 .status-dot{width:7px;height:7px;border-radius:50%;background:#2eaa78;box-shadow:0 0 0 4px rgba(46,170,120,.12)}
-.hero h1{font-size:clamp(3.6rem,7.1vw,6.7rem);line-height:.99;letter-spacing:-.085em;font-weight:800}
+.hero h1{font-size:clamp(3.6rem,6.2vw,6rem);line-height:1.02;letter-spacing:-.078em;font-weight:800}
 .highlight,.contact-section h2 span{color:var(--blue)}
 .hero-intro{font-size:1.02rem;line-height:1.85;color:#626b79;max-width:570px;margin-top:28px}
 .hero-actions{display:flex;align-items:center;gap:28px;margin-top:34px}
@@ -132,13 +132,13 @@ a{color:inherit}
 .contact-button{display:inline-flex;align-items:center;gap:35px;margin-top:35px;background:var(--blue);color:#fff;text-decoration:none;font-size:.85rem;font-weight:700;padding:17px 22px;border-radius:4px;transition:transform .2s,background .2s}
 .contact-button:hover{background:#1744c6}
 .contact-button span{font-size:1rem}
-footer{margin-top:115px;padding-top:20px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:#7d8795}
+footer{margin-top:88px;padding-top:20px;border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;color:#7d8795}
 footer>span,footer>a:last-child{font-size:.68rem}
 footer>a:last-child{text-decoration:none}
 :focus-visible{outline:3px solid #7391ff;outline-offset:4px;border-radius:3px}
 @media(max-width:850px){
-  .hero{gap:40px;grid-template-columns:1fr .75fr;padding-top:85px}
-  .hero h1{font-size:clamp(3.3rem,8vw,5rem)}
+  .hero{gap:40px;grid-template-columns:minmax(0,1.4fr) minmax(260px,.8fr);padding-top:85px}
+  .hero h1{font-size:clamp(3.3rem,7.2vw,5.6rem)}
   .project-info{padding:27px}
   .project-meta{font-size:.53rem}
   .about-grid{gap:50px}
