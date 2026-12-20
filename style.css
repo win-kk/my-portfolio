@@ -823,3 +823,10 @@ html{scroll-padding-top:0!important}
     white-space:nowrap;
   }
 }
+
+
+/* Bilingual language switcher */
+.language-switch{display:inline-flex;align-items:center;gap:8px;margin-left:5px;font-family:var(--mono);font-size:.65rem;letter-spacing:.08em;color:#8794aa}
+.language-switch a{text-decoration:none;color:#aab6ca!important;opacity:.75}
+.language-switch a:hover,.language-switch a.language-active{color:var(--blue)!important;opacity:1}
+@media(max-width:680px){.language-switch{gap:6px;margin-left:1px;font-size:.62rem}}
