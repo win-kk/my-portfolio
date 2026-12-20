@@ -501,3 +501,20 @@ footer .wordmark{color:#f3f6fc}
   .hero{padding-bottom:60px}
   .hero-note{transform:translateY(3px)}
 }
+
+
+/* Anchor navigation: bring section headings closer to the sticky header. */
+@media(min-width:681px){
+  .work-section.section,
+  .certificates-section.section,
+  .about-section.section{
+    padding-top:64px;
+  }
+}
+@media(max-width:680px){
+  .work-section.section,
+  .certificates-section.section,
+  .about-section.section{
+    padding-top:58px;
+  }
+}
