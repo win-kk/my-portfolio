@@ -518,3 +518,164 @@ footer .wordmark{color:#f3f6fc}
     padding-top:58px;
   }
 }
+
+
+/* Final portfolio refinement — consistent rhythm, hierarchy, and responsive behavior. */
+html{scroll-padding-top:96px}
+.section{padding-top:92px;padding-bottom:92px}
+.work-section,
+.certificates-section,
+.about-section,
+.contact-section{border-top:1px solid var(--line)}
+.section-heading{
+  align-items:flex-end;
+  gap:32px;
+  margin-bottom:48px;
+}
+.section-heading>div{min-width:0}
+.section-heading h2{
+  white-space:nowrap;
+  font-size:clamp(2.35rem,4vw,3.55rem);
+  line-height:1.08;
+}
+.section-heading .eyebrow{margin-bottom:15px}
+.section-aside{
+  max-width:290px;
+  padding:0 0 5px;
+  font-size:.9rem;
+  line-height:1.75;
+}
+.project-list{gap:24px}
+.project-card{min-width:0}
+.project-info{min-width:0}
+.project-info h3{line-height:1.12}
+.project-info>p{font-size:.9rem}
+.about-section .section-heading{margin-bottom:38px}
+.about-copy{max-width:900px}
+.about-copy p{
+  max-width:880px;
+  font-size:1.04rem;
+  line-height:1.9;
+  color:#c5cede;
+}
+.skills-panel{margin-top:48px}
+.skills-group>p{font-size:.68rem;letter-spacing:.1em}
+.education-timeline{
+  margin-top:76px;
+  padding-top:32px;
+}
+.education-timeline-heading{margin-bottom:30px}
+.education-timeline-heading .eyebrow{
+  font-size:.72rem;
+  letter-spacing:.12em;
+}
+.timeline-entry{
+  grid-template-columns:190px 22px minmax(0,1fr);
+  column-gap:24px;
+}
+.timeline-marker{min-height:178px}
+.timeline-content h4{font-size:1.55rem}
+.timeline-degree{font-size:.98rem}
+.timeline-school{font-size:.84rem}
+.timeline-focus{margin-top:22px}
+.timeline-tags span{font-size:.76rem;padding:9px 12px}
+
+/* Clearly identify all certificate examples as placeholders. */
+.certificate-card{min-height:350px}
+.certificate-demo{
+  color:#ffd58a;
+  background:rgba(164,116,35,.13);
+  border-color:#94713c;
+  font-size:.62rem;
+  font-weight:500;
+  line-height:1.35;
+  text-align:center;
+}
+.certificate-placeholder{
+  color:#ffd58a;
+  border-top-color:#665638;
+  font-size:.61rem;
+  line-height:1.55;
+  font-weight:500;
+}
+.certificate-note{
+  max-width:760px;
+  margin-top:22px;
+  padding:12px 16px;
+  border-left:2px solid #c69a52;
+  background:rgba(164,116,35,.08);
+  color:#d6c5a6;
+  font-size:.76rem;
+}
+
+/* Give the final call-to-action the same section boundary and breathing room. */
+.contact-section{
+  margin-top:0;
+  padding-top:88px;
+  padding-bottom:28px;
+}
+.contact-section>.eyebrow{margin-bottom:23px}
+footer{margin-top:82px}
+
+/* Tablet and mobile layout checks. */
+@media(max-width:900px){
+  .section{padding-top:78px;padding-bottom:78px}
+  .section-heading h2{white-space:normal}
+  .section-aside{max-width:260px}
+  .project-info{padding:28px}
+  .timeline-entry{grid-template-columns:150px 20px minmax(0,1fr);column-gap:18px}
+}
+@media(max-width:680px){
+  html{scroll-padding-top:112px}
+  .section{padding-top:64px;padding-bottom:64px}
+  .section-heading{
+    display:block;
+    margin-bottom:34px;
+  }
+  .section-heading h2{font-size:clamp(2.15rem,8vw,3rem)}
+  .section-aside{max-width:460px;margin-top:15px;font-size:.85rem}
+  .project-list{gap:18px}
+  .project-visual{min-height:260px}
+  .project-info{padding:25px;min-height:300px}
+  .project-info h3{font-size:1.8rem}
+  .project-meta{font-size:.62rem}
+  .about-section .section-heading{margin-bottom:28px}
+  .about-copy p{font-size:.96rem;line-height:1.85}
+  .skills-panel{margin-top:34px}
+  .skills-group{padding:19px 0}
+  .education-timeline{margin-top:58px;padding-top:25px}
+  .education-timeline-heading{margin-bottom:25px}
+  .timeline-entry{
+    grid-template-columns:14px minmax(0,1fr);
+    column-gap:15px;
+  }
+  .timeline-date{
+    grid-column:2;
+    grid-row:1;
+    margin-bottom:13px;
+  }
+  .timeline-marker{
+    grid-column:1;
+    grid-row:1 / span 2;
+    min-height:220px;
+  }
+  .timeline-content{grid-column:2;grid-row:2}
+  .timeline-content h4{font-size:1.3rem}
+  .timeline-degree{font-size:.9rem}
+  .timeline-school{font-size:.78rem}
+  .timeline-tags span{font-size:.69rem}
+  .certificate-grid{grid-template-columns:1fr;gap:14px}
+  .certificate-card{min-height:0;padding:23px}
+  .certificate-details{margin-top:24px}
+  .contact-section{padding-top:66px}
+  footer{margin-top:64px}
+}
+@media(max-width:420px){
+  .section-heading h2{font-size:2.1rem}
+  .project-info{padding:21px}
+  .project-meta{gap:8px}
+  .tech-list span{font-size:.69rem;padding:8px 9px}
+  .certificate-demo{max-width:132px}
+  .contact-section h2{font-size:clamp(2.8rem,13vw,4rem)}
+  .contact-button{max-width:100%;gap:12px;padding:15px;font-size:.73rem}
+}
