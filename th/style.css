@@ -839,3 +839,44 @@ body{font-family:var(--sans)}
 .section-heading h2{letter-spacing:-.045em}
 .project-info>p,.hero-intro,.about-copy p,.section-aside{line-height:1.95}
 @media(max-width:680px){.hero h1{line-height:1.3}.project-info>p,.hero-intro,.about-copy p{line-height:1.9}}
+
+/* Keep the language selector beside the contact action, at the far right. */
+.site-header .header-actions{
+  justify-self:end;
+  display:flex;
+  align-items:center;
+  gap:22px;
+}
+.site-header .language-switch{margin:0;flex:none}
+@media(max-width:680px){
+  .site-header .header-actions{gap:10px}
+}
+@media(max-width:460px){
+  .site-header .header-actions{grid-column:2;grid-row:1}
+  .site-header .header-cta{grid-column:auto;grid-row:auto}
+}
+
+/* Thai typography: keep the hierarchy and visual scale close to English. */
+.hero h1{
+  font-size:clamp(2.85rem,5.05vw,4.75rem);
+  line-height:1.32;
+  letter-spacing:-.035em;
+  overflow-wrap:normal;
+}
+.hero-intro{font-size:.94rem;line-height:1.9;max-width:590px}
+.note-title{font-size:1.42rem;line-height:1.35;letter-spacing:-.035em}
+.section-heading h2{font-size:clamp(2.05rem,3.4vw,3.15rem);line-height:1.25;letter-spacing:-.035em}
+.section-aside{font-size:.82rem;line-height:1.85}
+.project-info>p,.about-copy p{font-size:.88rem;line-height:1.95}
+.project-info h3{font-size:1.65rem;letter-spacing:-.025em}
+.certificate-card h3{font-size:1.12rem;line-height:1.45;letter-spacing:-.025em}
+.contact-section h2{font-size:clamp(2.8rem,5vw,4.5rem);line-height:1.3;letter-spacing:-.04em}
+@media(max-width:900px){
+ .hero h1{font-size:clamp(2.65rem,6.1vw,4.1rem)}
+}
+@media(max-width:680px){
+ .hero h1{font-size:clamp(2.35rem,8vw,3.2rem);line-height:1.38}
+ .section-heading h2{font-size:clamp(1.9rem,7vw,2.65rem)}
+ .project-info h3{font-size:1.55rem}
+ .contact-section h2{font-size:clamp(2.5rem,10vw,3.5rem)}
+}
