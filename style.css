@@ -399,3 +399,98 @@ footer .wordmark{color:#f3f6fc}
   .site-header .header-cta{grid-column:2;grid-row:1}
   .site-header .wordmark{grid-column:1;grid-row:1}
 }
+
+
+/* Education timeline — minimal editorial treatment, no card or boxed background. */
+.education-timeline{
+  margin-top:88px;
+  padding-top:34px;
+  border-top:1px solid var(--line);
+}
+.education-timeline-heading{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:24px;
+  margin-bottom:36px;
+}
+.education-timeline-heading .eyebrow{margin:0;flex:none}
+.education-timeline-heading h3{
+  font-size:clamp(1.35rem,2.2vw,1.8rem);
+  line-height:1.2;
+  letter-spacing:-.055em;
+  font-weight:800;
+}
+.timeline-entry{
+  display:grid;
+  grid-template-columns:170px 22px minmax(0,1fr);
+  column-gap:22px;
+  position:relative;
+  padding-bottom:10px;
+}
+.timeline-date{
+  padding-top:3px;
+  color:var(--blue);
+  font:500 .7rem var(--mono);
+  letter-spacing:.08em;
+}
+.timeline-marker{
+  position:relative;
+  display:flex;
+  justify-content:center;
+  min-height:190px;
+}
+.timeline-marker::before{
+  content:"";
+  position:absolute;
+  top:8px;
+  bottom:-10px;
+  width:1px;
+  background:linear-gradient(to bottom,var(--blue),var(--line));
+}
+.timeline-marker span{
+  position:relative;
+  z-index:1;
+  width:9px;
+  height:9px;
+  margin-top:3px;
+  border-radius:50%;
+  background:var(--blue);
+  box-shadow:0 0 0 5px rgba(131,165,255,.12);
+}
+.timeline-content{padding-bottom:26px}
+.timeline-content h4{
+  color:#f3f6fc;
+  font-size:1.35rem;
+  line-height:1.25;
+  letter-spacing:-.045em;
+}
+.timeline-degree{margin-top:8px;color:#e0e8f6;font-size:.9rem}
+.timeline-school{margin-top:6px;color:#aebbd0;font-size:.78rem;line-height:1.6}
+.timeline-focus{margin-top:25px}
+.timeline-focus-label{
+  color:#91adff;
+  font:500 .62rem var(--mono);
+  letter-spacing:.09em;
+}
+.timeline-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.timeline-tags span{
+  color:#dce6f8;
+  border:1px solid #3b4962;
+  background:#18243a;
+  border-radius:3px;
+  padding:8px 11px;
+  font-size:.72rem;
+  font-weight:600;
+}
+@media(max-width:680px){
+  .education-timeline{margin-top:64px;padding-top:27px}
+  .education-timeline-heading{display:block;margin-bottom:28px}
+  .education-timeline-heading h3{margin-top:12px}
+  .timeline-entry{grid-template-columns:14px minmax(0,1fr);column-gap:15px}
+  .timeline-date{grid-column:2;grid-row:1;margin-bottom:14px}
+  .timeline-marker{grid-column:1;grid-row:1 / span 2;min-height:225px}
+  .timeline-content{grid-column:2;grid-row:2}
+  .timeline-content h4{font-size:1.2rem}
+  .timeline-tags span{font-size:.68rem}
+}
