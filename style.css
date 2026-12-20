@@ -766,3 +766,21 @@ html{scroll-padding-top:0!important}
 @media(max-width:680px){
   .hero-note{display:none}
 }
+
+
+/* Mobile hero footer alignment: stack the portfolio index beneath social links. */
+@media(max-width:680px){
+  .hero-index{
+    position:static;
+    justify-self:start;
+    text-align:left;
+    margin-top:-24px;
+    padding:0;
+  }
+  .hero{
+    padding-bottom:48px;
+    row-gap:0;
+  }
+  .hero-copy{margin-bottom:0}
+  .social-links{margin-bottom:0}
+}
