@@ -679,3 +679,61 @@ footer{margin-top:82px}
   .contact-section h2{font-size:clamp(2.8rem,13vw,4rem)}
   .contact-button{max-width:100%;gap:12px;padding:15px;font-size:.73rem}
 }
+
+
+/* Section anchor polish: preserve dividers while avoiding a divider directly under the sticky header. */
+#work:target,
+#certificates:target,
+#about:target,
+#contact:target{
+  border-top-color:transparent;
+}
+
+/* Mobile navigation and layout safeguards. */
+@media(max-width:680px){
+  html{scroll-padding-top:124px}
+  .site-header nav{
+    display:flex;
+    flex-wrap:nowrap;
+    white-space:nowrap;
+    gap:clamp(9px,2.6vw,16px);
+  }
+  .site-header nav a{font-size:.7rem}
+  .site-header .wordmark{font-size:1.35rem}
+  .site-header .header-cta{white-space:nowrap}
+  .section-heading h2{white-space:normal;overflow-wrap:anywhere}
+  .project-card,
+  .certificate-card,
+  .about-section,
+  .contact-section{min-width:0}
+  .project-visual{width:100%;min-width:0}
+  .project-info{overflow-wrap:anywhere}
+  .tech-list span,
+  .skill-chips span,
+  .timeline-tags span{max-width:100%;overflow-wrap:anywhere}
+}
+@media(max-width:460px){
+  .site-header{
+    grid-template-columns:minmax(0,1fr) auto;
+    min-height:78px;
+    padding:9px 16px 7px;
+  }
+  .site-header nav{
+    grid-column:1 / -1;
+    grid-row:2;
+    justify-self:center;
+    padding:2px 0 3px;
+    gap:clamp(8px,3vw,13px);
+  }
+  .site-header nav a{font-size:.68rem}
+  .site-header .header-cta{grid-column:2;grid-row:1}
+  .site-header .wordmark{grid-column:1;grid-row:1}
+}
+@media(max-width:360px){
+  .site-header{padding-inline:12px}
+  .site-header nav{gap:8px}
+  .site-header nav a{font-size:.64rem}
+  .header-cta{font-size:.66rem;padding:7px 8px}
+  .wrap{width:calc(100% - 32px)}
+  .section-heading h2{font-size:2rem}
+}
