@@ -784,3 +784,20 @@ html{scroll-padding-top:0!important}
   .hero-copy{margin-bottom:0}
   .social-links{margin-bottom:0}
 }
+
+
+/* Mobile: keep the portfolio index on the same row as the social links. */
+@media(max-width:680px){
+  .hero{position:relative;padding-bottom:80px}
+  .hero-index{
+    position:absolute;
+    right:20px;
+    left:auto;
+    bottom:44px;
+    justify-self:auto;
+    text-align:right;
+    margin:0;
+    padding:0;
+  }
+  .social-links{margin-bottom:0}
+}
