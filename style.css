@@ -681,15 +681,32 @@ footer{margin-top:82px}
 }
 
 
-/* Anchor navigation: let the sticky header cover the section divider while keeping it in the document. */
-html{scroll-padding-top:0!important}
+/* Anchor navigation: move each section's top divider above the viewport.
+   The section's own top padding keeps its heading below the sticky header. */
+#work,
+#certificates,
+#about,
+#contact{
+  scroll-margin-top:-1px;
+}
 @media(max-width:680px){
   #work.section,
   #certificates.section,
-  #about.section,
-  #contact.section{
-    scroll-margin-top:0;
-    padding-top:112px;
+  #about.section{
+    padding-top:110px;
+  }
+  #contact.contact-section{
+    padding-top:118px;
+  }
+}
+@media(max-width:460px){
+  #work.section,
+  #certificates.section,
+  #about.section{
+    padding-top:124px;
+  }
+  #contact.contact-section{
+    padding-top:130px;
   }
 }
 
