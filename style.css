@@ -759,3 +759,10 @@ html{scroll-padding-top:0!important}
   .wrap{width:calc(100% - 32px)}
   .section-heading h2{font-size:2rem}
 }
+
+
+/* Mobile-only simplification: remove the secondary current-focus panel.
+   Desktop layout remains untouched. */
+@media(max-width:680px){
+  .hero-note{display:none}
+}
