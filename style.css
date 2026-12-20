@@ -275,3 +275,22 @@ footer .wordmark{color:#f3f6fc}
 @media(max-width:390px){
   .site-header nav{gap:10px}
 }
+
+
+/* Final header correction: center navigation against the viewport, not the free space between logo and CTA. */
+.site-header{position:sticky;isolation:isolate}
+.site-header nav{
+  position:absolute;
+  left:50%;
+  transform:translateX(-50%);
+  margin:0;
+  justify-self:auto;
+}
+@media(max-width:680px){
+  .site-header nav{
+    position:static;
+    left:auto;
+    transform:none;
+    justify-self:center;
+  }
+}
