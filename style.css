@@ -681,12 +681,16 @@ footer{margin-top:82px}
 }
 
 
-/* Section anchor polish: preserve dividers while avoiding a divider directly under the sticky header. */
-#work:target,
-#certificates:target,
-#about:target,
-#contact:target{
-  border-top-color:transparent;
+/* Anchor navigation: let the sticky header cover the section divider while keeping it in the document. */
+html{scroll-padding-top:0!important}
+@media(max-width:680px){
+  #work.section,
+  #certificates.section,
+  #about.section,
+  #contact.section{
+    scroll-margin-top:0;
+    padding-top:112px;
+  }
 }
 
 /* Mobile navigation and layout safeguards. */
