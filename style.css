@@ -689,7 +689,7 @@ html{scroll-padding-top:0!important}
 #certificates,
 #about,
 #contact{
-  scroll-margin-top:0;
+  scroll-margin-top:32px;
 }
 @media(max-width:680px){
   #work.section,
