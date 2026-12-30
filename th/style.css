@@ -688,7 +688,10 @@ html{scroll-padding-top:0!important}
 #work,
 #certificates,
 #about,
-#contact{
+#contact,
+#klerafi,
+#nexfolio,
+#education{
   scroll-margin-top:32px;
 }
 @media(max-width:680px){
@@ -888,7 +891,13 @@ html,body{overflow-x:hidden}
 .hero h1{letter-spacing:-.03em}
 .section-heading h2,.contact-section h2,.project-info h3,.note-title,.timeline-content h3,.timeline-content h4{letter-spacing:-.025em}
 .hero-intro{max-width:620px}
-.hero-featured .note-title{margin:28px 0 20px}
+.hero-highlights .note-title{margin:28px 0 20px}
+.highlight-list{list-style:none;display:grid;gap:10px;margin-top:22px}
+.highlight-list a{display:flex;flex-direction:column;gap:4px;min-height:44px;padding:12px 13px;border:1px solid #3b4962;background:#18243a;border-radius:4px;text-decoration:none;color:#f3f6fc}
+.highlight-list a:hover{border-color:#83a5ff}
+.highlight-kicker{font:500 .75rem var(--mono);letter-spacing:.06em;color:#91adff}
+.highlight-list strong{font-size:.86rem;line-height:1.5;font-weight:700}
+.highlight-list a>span:last-child{font-size:.78rem;line-height:1.55;color:#b4bfd1}
 .featured-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:#f3f6fc;font-size:.82rem;font-weight:800;text-decoration:none;border-bottom:1px solid #52617a;padding-bottom:5px}
 .featured-link span{color:var(--blue)}
 .project-featured{border-color:#4d6798}
@@ -928,7 +937,8 @@ html,body{overflow-x:hidden}
 .kicker,.eyebrow,.note-top,.note-label,.hero-index,.skills-group>p{font-size:.75rem}
 .tech-list::before{content:"เทคโนโลยี"}
 @media(max-width:680px){
-  .hero-note.hero-featured{display:block;max-width:none}
+  .hero-note.hero-highlights{display:block;max-width:none;margin-top:8px}
+  .highlight-list{margin-top:16px}
   .hero h1{font-size:clamp(2.35rem,10vw,3.2rem);line-height:1.25}
   .project-visual{min-height:0;padding:22px 16px 16px}
   .visual-window,.folio-sheet,.klerafi-panel,.architecture-art{transform:none}
