@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css?v=17">
+  <link rel="stylesheet" href="style.css?v=18">
 </head>
 <body>
   <header class="site-header">
@@ -46,13 +46,13 @@
         <p class="hero-intro">I’m an international Software Engineering student at CAMT, Chiang Mai University, originally from Myanmar. I focus on backend systems, web3, and hackathons.</p>
         <div class="hero-actions">
           <a class="button button-dark" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+          <a class="button button-ghost" href="assets/Win_Khant_Ko_Ko_CV.pdf" download>Download CV</a>
           <a class="text-link" href="mailto:kk.winkhant@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
         </div>
         <div class="social-links">
           <a href="https://github.com/win-kk" target="_blank" rel="noreferrer">GitHub ↗</a>
+          <a href="https://www.linkedin.com/in/winkhantkoko/" target="_blank" rel="noreferrer">LinkedIn ↗</a>
           <a href="mailto:kk.winkhant@gmail.com">Email ↗</a>
-          <!-- TODO: add resume/CV button when Win provides the file -->
-          <!-- TODO: add LinkedIn link when Win provides the URL -->
         </div>
       </div>
       <aside class="hero-note hero-highlights" aria-label="Highlights">
@@ -99,26 +99,43 @@
         </article>
 
         <article class="project-card project-nexfolio" id="nexfolio">
-          <div class="project-visual visual-nexfolio" aria-hidden="true">
-            <div class="folio-sheet">
-              <div class="folio-top"><span>NEXFOLIO</span><span>PROFILE / 001</span></div>
-              <div class="folio-avatar">WK</div>
-              <div class="folio-name">Your work.<br><em>Your next move.</em></div>
-              <div class="folio-lines"><i></i><i></i><i></i></div>
-              <div class="folio-bottom"><span>CAREER PROFILE</span><span>↗</span></div>
+          <div class="project-visual visual-nexfolio">
+            <div class="shot-gallery" data-gallery>
+              <figure class="shot-main">
+                <img data-gallery-main src="assets/nexfolio/landing.webp" width="960" height="600" alt="Nexfolio landing page with the headline Your career. Your next. and a sample resume preview." loading="lazy">
+              </figure>
+              <div class="shot-thumbs" role="tablist" aria-label="Nexfolio screenshots">
+                <button type="button" class="shot-thumb" role="tab" aria-selected="true" data-gallery-thumb data-src="assets/nexfolio/landing.webp" data-alt="Nexfolio landing page with the headline Your career. Your next. and a sample resume preview.">
+                  <img src="assets/nexfolio/landing-thumb.webp" width="240" height="150" alt="" loading="lazy">
+                  <span class="visually-hidden">Landing page</span>
+                </button>
+                <button type="button" class="shot-thumb" role="tab" aria-selected="false" tabindex="-1" data-gallery-thumb data-src="assets/nexfolio/dashboard.webp" data-alt="Nexfolio demo dashboard showing the master profile and steps for resumes and a portfolio website.">
+                  <img src="assets/nexfolio/dashboard-thumb.webp" width="240" height="150" alt="" loading="lazy">
+                  <span class="visually-hidden">Dashboard</span>
+                </button>
+                <button type="button" class="shot-thumb" role="tab" aria-selected="false" tabindex="-1" data-gallery-thumb data-src="assets/nexfolio/resume-editor.webp" data-alt="Nexfolio resume studio with saved tailored resumes for Alex Morgan.">
+                  <img src="assets/nexfolio/resume-editor-thumb.webp" width="240" height="150" alt="" loading="lazy">
+                  <span class="visually-hidden">Resume studio</span>
+                </button>
+                <button type="button" class="shot-thumb" role="tab" aria-selected="false" tabindex="-1" data-gallery-thumb data-src="assets/nexfolio/public-portfolio.webp" data-alt="Published Nexfolio portfolio page for Alex Morgan with selected projects.">
+                  <img src="assets/nexfolio/public-portfolio-thumb.webp" width="240" height="150" alt="" loading="lazy">
+                  <span class="visually-hidden">Public portfolio</span>
+                </button>
+              </div>
             </div>
-            <span class="visual-caption">CAREER MANAGEMENT PLATFORM</span>
           </div>
           <div class="project-info">
             <div class="project-meta"><span>02 — PRODUCT DEVELOPMENT</span><span class="project-status status-complete">● LIVE</span></div>
             <h3>Nexfolio</h3>
-            <p class="case-study"><strong>Problem.</strong> Career details often live in separate files, so a profile, resume, and portfolio drift out of sync.</p>
-            <p class="case-study"><strong>What I did.</strong> I built a career workspace around one master profile. From that profile, a person can create tailored resumes and publish a shareable portfolio website. The homepage includes a no-signup demo.</p>
-            <p class="case-study"><strong>Status.</strong> Live, with a public demo and public source code.</p>
-            <div class="tech-list"><span>Next.js</span><span>TypeScript</span><span>Tailwind CSS</span><span>Supabase</span></div>
+            <p class="case-study"><strong>Problem.</strong> Career history often lives in scattered files, so a resume and a personal site have to be rebuilt for every opportunity.</p>
+            <p class="case-study"><strong>What I did.</strong> I built a career workspace around one private master profile. From that profile, a person can create tailored resumes and publish a one-page portfolio. A no-signup demo is available.</p>
+            <p class="case-study"><strong>Status.</strong> Live, with a public demo, public source code, and release v1.0.0.</p>
+            <div class="tech-list"><span>Next.js App Router</span><span>TypeScript</span><span>Supabase</span><span>Tailwind CSS</span><span>Vercel AI Gateway</span><span>Playwright</span></div>
             <div class="project-links">
-              <a class="project-link" href="https://nexfolio-plum.vercel.app" target="_blank" rel="noreferrer">Live demo <span aria-hidden="true">↗</span></a>
-              <a class="project-link" href="https://github.com/win-kk/nexfolio" target="_blank" rel="noreferrer">Explore repository <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://nexfolio-plum.vercel.app/demo" target="_blank" rel="noreferrer">Try the demo <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://nexfolio-plum.vercel.app" target="_blank" rel="noreferrer">Live site <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="https://github.com/win-kk/nexfolio" target="_blank" rel="noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+              <a class="project-link" href="nexfolio/">Read case study <span aria-hidden="true">→</span></a>
             </div>
           </div>
         </article>
@@ -216,9 +233,13 @@
       <p class="eyebrow">03 / CONTACT</p>
       <h2>Let’s make<br><span>something useful.</span></h2>
       <a class="contact-button" href="mailto:kk.winkhant@gmail.com">kk.winkhant@gmail.com <span aria-hidden="true">↗</span></a>
-      <!-- TODO: add resume/CV and LinkedIn links here when Win provides them -->
-      <footer><a class="wordmark" href="#top" aria-label="WK, Win Khant Ko Ko, back to top">WK<span>.</span></a><span>Designed &amp; built by Win Khant Ko Ko</span><a href="#top">Back to top ↑</a></footer>
+      <div class="contact-links">
+        <a class="button button-ghost" href="assets/Win_Khant_Ko_Ko_CV.pdf" download>Download CV</a>
+        <a class="text-link" href="https://www.linkedin.com/in/winkhantkoko/" target="_blank" rel="noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+      <footer><a class="wordmark" href="#top" aria-label="WK, Win Khant Ko Ko, back to top">WK<span>.</span></a><span>Designed &amp; built by Win Khant Ko Ko</span><a href="https://www.linkedin.com/in/winkhantkoko/" target="_blank" rel="noreferrer">LinkedIn ↗</a><a href="#top">Back to top ↑</a></footer>
     </section>
   </main>
+  <script src="assets/nexfolio/gallery.js" defer></script>
 </body>
 </html>
