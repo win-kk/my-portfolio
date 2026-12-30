@@ -846,3 +846,79 @@ html{scroll-padding-top:0!important}
   .site-header .header-actions{grid-column:2;grid-row:1}
   .site-header .header-cta{grid-column:auto;grid-row:auto}
 }
+
+
+/* Portfolio review fixes: contrast, featured work, mobile tap targets, and heading rhythm. */
+html,body{overflow-x:hidden}
+.wordmark{letter-spacing:-.04em}
+.hero h1{letter-spacing:-.035em;line-height:1.08}
+.section-heading h2,.contact-section h2,.project-info h3,.note-title,.timeline-content h3,.timeline-content h4{letter-spacing:-.03em}
+.hero-intro{max-width:620px}
+.hero-featured .note-title{margin:28px 0 20px}
+.featured-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:#f3f6fc;font-size:.82rem;font-weight:800;text-decoration:none;border-bottom:1px solid #52617a;padding-bottom:5px}
+.featured-link span{color:var(--blue)}
+.project-featured{border-color:#4d6798}
+.winner-badge{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:8px 11px;border:1px solid #94713c;background:rgba(164,116,35,.16);color:#ffd58a;font-size:.78rem;font-weight:700;line-height:1.4;border-radius:4px}
+.hero-featured .winner-badge{margin:0 0 18px}
+.hero-featured .note-title{margin-bottom:14px}
+.visual-klerafi{background:#1a2744}
+.klerafi-panel{width:78%;max-width:360px;background:#10192c;border:1px solid #3b4f73;padding:22px 22px 18px;box-shadow:0 16px 35px rgba(0,0,0,.22);display:flex;flex-direction:column;gap:16px}
+.klerafi-top,.klerafi-foot{display:flex;justify-content:space-between;gap:10px;font:500 .68rem var(--mono);letter-spacing:.08em;color:#b7c6de}
+.klerafi-title{font-size:1.45rem;line-height:1.2;font-weight:800;letter-spacing:-.03em;color:#f3f6fc}
+.klerafi-steps{display:flex;flex-wrap:wrap;gap:8px}
+.klerafi-steps span{font-size:.72rem;font-weight:700;color:#e0e8f6;border:1px solid #3b4962;background:#18243a;border-radius:4px;padding:8px 10px}
+.project-visual{flex-direction:column;gap:14px;padding:28px 18px 18px}
+.visual-caption{position:static;font-size:.75rem;letter-spacing:.08em;color:#c5d0e2}
+.mock-title,.mock-download,.mock-download b,.folio-name,.folio-sheet{color:#151a24}
+.mock-download small{color:#5d6878}
+.mock-download strong{color:#3158c8}
+.folio-name em{color:#2f4ec4}
+.folio-top,.folio-bottom{color:#4d5868;font-size:.68rem}
+.window-bar span{font-size:.68rem;color:#5d6b7d}
+.mock-sidebar{font-size:.68rem}
+.mock-download b{font-size:.72rem}
+.mock-download small{font-size:.68rem}
+.case-study{font-size:.9rem;line-height:1.75;color:#bdc7d7;margin-top:12px;max-width:490px}
+.case-study strong{color:#f3f6fc;font-weight:700}
+.project-info h3{margin-top:22px}
+.project-links{display:flex;flex-wrap:wrap;gap:16px 22px;margin-top:auto;padding-top:24px}
+.project-link{margin-top:0;padding-top:0}
+.project-private{margin-top:auto;padding-top:24px;font-size:.82rem;font-weight:700;color:#f1c875}
+.project-meta{font-size:.75rem}
+.tech-list span{font-size:.75rem}
+.timeline-content h3{color:#f3f6fc;font-size:1.55rem;line-height:1.25;font-weight:800}
+.site-header nav a,.header-cta,.language-switch,.language-switch a{font-size:.8125rem}
+.language-switch a{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:8px 10px}
+.site-header nav a,.header-cta,.social-links a,.text-link,.project-link,.featured-link,.contact-button,.button{min-height:44px}
+.site-header nav a,.header-cta,.social-links a{display:inline-flex;align-items:center}
+.kicker,.eyebrow,.note-top,.note-label,.hero-index,.skills-group>p{font-size:.75rem}
+@media(max-width:680px){
+  .hero-note.hero-featured{display:block;max-width:none}
+  .hero h1{font-size:clamp(2.6rem,12vw,3.6rem)}
+  .project-visual{min-height:0;padding:22px 16px 16px}
+  .visual-window,.folio-sheet,.klerafi-panel,.architecture-art{transform:none}
+  .site-header nav a{font-size:.8125rem;padding:8px 4px}
+  .header-cta{font-size:.8125rem;padding:10px 12px}
+  .language-switch{font-size:.8125rem}
+}
+@media(max-width:390px){
+  .hero h1{font-size:2.45rem}
+  .site-header nav{gap:10px}
+  .site-header nav a{font-size:.8125rem}
+  .klerafi-title{font-size:1.2rem}
+}
+@media(max-width:320px){
+  .wrap{width:calc(100% - 28px)}
+  .site-header{padding-inline:12px}
+  .site-header nav{gap:8px}
+  .hero h1{font-size:2.2rem}
+  .kicker-place{display:none}
+}
+.second{opacity:1}
+.mock-download small,.mock-download b,.window-bar span,.mock-sidebar,.folio-top,.folio-bottom{font-size:.75rem}
+.mock-download small{color:#3f4a5a}
+.mock-sidebar span{opacity:.85}
+@media(max-width:680px){
+  .folio-sheet{width:86%;max-width:340px}
+  .visual-window{width:90%}
+}
