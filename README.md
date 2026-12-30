@@ -3,7 +3,8 @@
 Personal portfolio site for Win Khant Ko Ko, a Software Engineering student at CAMT, Chiang Mai University.
 
 **Live site:** https://win-kk.github.io/my-portfolio/  
-**Thai version:** https://win-kk.github.io/my-portfolio/th/
+**Thai version:** https://win-kk.github.io/my-portfolio/th/  
+**Nexfolio case study:** https://win-kk.github.io/my-portfolio/nexfolio/
 
 ## Tech stack
 
@@ -18,9 +19,14 @@ Personal portfolio site for Win Khant Ko Ko, a Software Engineering student at C
 ├── style.css       # English styling
 ├── favicon.svg     # WK monogram
 ├── og-image.png    # social preview image
+├── nexfolio/       # English Nexfolio case study
+├── assets/
+│   ├── Win_Khant_Ko_Ko_CV.pdf
+│   └── nexfolio/   # screenshots and gallery script
 ├── th/
 │   ├── index.html  # Thai page
-│   └── style.css   # Thai styling, including Noto Sans Thai
+│   ├── style.css   # Thai styling, including Noto Sans Thai
+│   └── nexfolio/   # Thai Nexfolio case study
 └── README.md
 ```
 
@@ -54,6 +60,6 @@ Then visit `http://localhost:8000` for English or `http://localhost:8000/th/` fo
 
 ## Contact
 
-kk.winkhant@gmail.com
-
-<!-- TODO: add resume/CV and LinkedIn when Win provides them -->
+- Email: kk.winkhant@gmail.com
+- LinkedIn: https://www.linkedin.com/in/winkhantkoko/
+- CV: [assets/Win_Khant_Ko_Ko_CV.pdf](assets/Win_Khant_Ko_Ko_CV.pdf)
