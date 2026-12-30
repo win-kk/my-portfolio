@@ -858,6 +858,9 @@ html,body{overflow-x:hidden}
 .featured-link{display:inline-flex;align-items:center;gap:8px;margin-top:22px;color:#f3f6fc;font-size:.82rem;font-weight:800;text-decoration:none;border-bottom:1px solid #52617a;padding-bottom:5px}
 .featured-link span{color:var(--blue)}
 .project-featured{border-color:#4d6798}
+.winner-badge{display:inline-flex;align-items:center;gap:6px;margin-top:14px;padding:8px 11px;border:1px solid #94713c;background:rgba(164,116,35,.16);color:#ffd58a;font-size:.78rem;font-weight:700;line-height:1.4;border-radius:4px}
+.hero-featured .winner-badge{margin:0 0 18px}
+.hero-featured .note-title{margin-bottom:14px}
 .visual-klerafi{background:#1a2744}
 .klerafi-panel{width:78%;max-width:360px;background:#10192c;border:1px solid #3b4f73;padding:22px 22px 18px;box-shadow:0 16px 35px rgba(0,0,0,.22);display:flex;flex-direction:column;gap:16px}
 .klerafi-top,.klerafi-foot{display:flex;justify-content:space-between;gap:10px;font:500 .68rem var(--mono);letter-spacing:.08em;color:#b7c6de}
